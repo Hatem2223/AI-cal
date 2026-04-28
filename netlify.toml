@@ -1,0 +1,18 @@
+[build]
+command = "echo 'Build complete'"
+functions = "netlify/functions"
+publish = "netlify"
+
+[build.environment]
+PYTHON_VERSION = "3.11"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[functions]
+node_bundler = "esbuild"
+
+[[plugins]]
+package = "@netlify/plugin-python-function-utils"

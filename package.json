@@ -1,0 +1,24 @@
+{
+  "name": "xgboost-calories-prediction",
+  "version": "1.0.0",
+  "description": "XGBoost model to predict calories burnt using exercise metrics - Deployed on Netlify",
+  "main": "netlify/index.html",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build needed'",
+    "test": "echo 'Testing deployment...'"
+  },
+  "keywords": [
+    "xgboost",
+    "machine-learning",
+    "prediction",
+    "fitness",
+    "calories",
+    "netlify"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "netlify-cli": "^17.0.0"
+  }
+}

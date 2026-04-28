@@ -1,0 +1,17 @@
+name: xgboost-calories-prediction
+metadata:
+  template: xgboost-ml-prediction-api
+  description: XGBoost Model API for Calories Prediction on Azure Container Apps
+services:
+  api:
+    project: .
+    language: python
+    docker:
+      path: ./Dockerfile
+      context: .
+    host: containerapp
+
+env:
+  LOCATION: westus
+  AZURE_TENANT_ID: ${AZURE_TENANT_ID}
+  AZURE_SUBSCRIPTION_ID: ${AZURE_SUBSCRIPTION_ID}
